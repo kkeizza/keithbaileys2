@@ -1,24 +1,29 @@
 {
-  "name": "xspacesocket",
-  "version": "1.3.3",
-  "description": "Keith Baileys2 \u2014 CommonJS WhatsApp Web library with album messages, sticker packs, group status, native buttons, and view-once recovery.",
+  "name": "keithbaileys2",
+  "version": "1.1.4",
+  "description": "A lightweight, full-featured WhatsApp Web API library for Node.js with album messages, sticker packs, group status, native buttons, and view-once recovery.",
+  "main": "lib/index.js",
+  "homepage": "https://github.com/kkeizza/keithbaileys2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kkeizza/keithbaileys2.git"
+  },
+  "author": "keithkeizzah",
+  "license": "MIT",
   "keywords": [
     "whatsapp",
-    "automation",
+    "whatsapp-api",
+    "whatsapp-web",
     "baileys",
+    "whatsapp-bot",
+    "messaging",
+    "chat",
+    "album-messages",
     "group-status",
-    "wolf-tech",
-    "wolvarex"
+    "native-flow",
+    "sticker-pack"
   ],
-  "homepage": "https://gitlab.com/Casper-Tech-ke/baileys",
-  "repository": {
-    "url": "https://gitlab.com/Casper-Tech-ke/baileys.git"
-  },
-  "license": "MIT",
-  "author": "Briton Kiplangat (Silent Wolf) <WOLF TECH>",
-  "main": "lib/index.js",
   "files": [
-    "CHANGELOG.md",
     "WAProto/**/*",
     "engine-requirements.js",
     "lib/**/*",
