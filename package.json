@@ -27,7 +27,6 @@
     "WAProto/**/*",
     "engine-requirements.js",
     "lib/**/*",
-    "poster.webp",
     "rust-bridge.cjs"
   ],
   "dependencies": {
